@@ -24,16 +24,21 @@ app = FastAPI(
     redoc_url="/redoc",
 )
 
-# Local development defaults. Restrict these origins before public deployment.
+# Allow the deployed Netlify frontend and local development frontends.
+# CORS is not authentication; add API authentication/rate limiting before
+# exposing this backend to unrestricted public traffic.
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
+        "https://ragbasedai.netlify.app",
         "http://localhost:8501",
         "http://127.0.0.1:8501",
+        "http://localhost:8000",
+        "http://127.0.0.1:8000",
     ],
     allow_credentials=False,
-    allow_methods=["GET", "POST"],
-    allow_headers=["Content-Type", "Accept"],
+    allow_methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["Content-Type", "Accept", "Authorization"],
 )
 
 
