@@ -58,6 +58,7 @@ University-Academic-Assistant/
 │   ├── app.js
 │   ├── index.html
 │   └── style.css
+├── LICENSE
 ├── requirements.txt
 └── README.md
 ```
@@ -157,4 +158,6 @@ This setup is intended for development and demonstration. A public tunnel can ma
 
 ## License
 
-Add a license file if you intend to specify reuse and distribution terms for this project.
+This project is licensed under the **MIT License**. You may use, copy, modify, merge, publish, distribute, sublicense, and sell copies of the software, subject to the conditions in the [LICENSE](LICENSE) file.
+
+Copyright © 2026 Sohail Anwar.
